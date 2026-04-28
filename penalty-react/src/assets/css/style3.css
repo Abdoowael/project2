@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    direction: rtl;
+    font-family: 'Cairo', sans-serif;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111;
+    padding: 15px 50px;
+    color: #1fa858;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #fdfffd;
+    text-decoration: none;
+}
+
+.login-btn {
+    background: #37a34e;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    color: white;
+}
+
+/* Hero */
+
+/* طبقة غامقة خفيفة */
+.overlay {
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* اللوجو */
+.hero-logo {
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+/* كلمة Penalty */
+.overlay h1 {
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+
+/* قسم الصورة البارزة (Hero) */
+.hero {
+
+
+    /* رابط لصورة ملعب تجريبية، يمكنك استبدالها بصورتك الخاصة */
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('/hero-stadium.jpg') center/cover no-repeat;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 5px solid var(--primary-green);
+}
+
+.hero-logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+    font-size: 48px;
+    font-weight: 900;
+    letter-spacing: 5px;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+/* قسم "من نحن" (About Us) */
+
+.about-us {
+    background: #111;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 900;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.content-box {
+    background-color: #28a745;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 50px;
+    border-radius: 20px;
+    text-align: right;
+}
+
+.content-box p {
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.content-box p:last-child {
+    margin-bottom: 0;
+}
+
+.content-box p span {
+    color: var(--text-light);
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+
+
+
+/* التذييل (Footer) */
+
+footer {
+    background: #28a745;
+    padding: 40px 50px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-links { display: flex; list-style: none; }
+.footer-links li { margin-right: 20px; }
+.footer-links li a { color: white; text-decoration: none; font-size: 15px; }
+ 
+.social-icons {
+    display: flex;
+    gap: 15px; /* المسافة بين الأيقونات */
+}
+
+.social-icons a {
+    text-decoration: none;
+    background-color: white; /* الخلفية البيضاء */
+    color: #555; /* لون الأيقونة من الداخل */
+    width: 35px;
+    height: 35px;
+    border-radius: 50%; /* عشان تكون مدورة */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background-color: #0c0c0c; /* تغيير اللون عند الوقوف عليها */
+    color: white;
+}
+
+
+
+
+/* استجابة الشاشات الصغيرة (Responsive Design) */
+@media (max-width: 768px) {
+    .navbar, .footer-container {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    
+    .nav-links ul, .footer-links ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-logo {
+        font-size: 32px;
+    }
+
+    .content-box {
+        padding: 30px 20px;
+    }
+  }
